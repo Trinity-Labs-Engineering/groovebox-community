@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+sysroot="${GROOVEBOX_ARM64_SYSROOT:-${ARM_SYSROOT:-${PI_SYSROOT:-/opt/pi-sysroot}}}"
+loader="$sysroot/lib/ld-linux-aarch64.so.1"
+target_helper="$PWD/juce_vst3_helper"
+
+if [[ ! -x "$loader" ]]; then
+  echo "Debian ARM64 dynamic loader not found: $loader" >&2
+  exit 1
+fi
+if [[ ! -x "$target_helper" ]]; then
+  echo "JUCE VST3 helper was not built in $PWD." >&2
+  exit 1
+fi
+
+exec "$loader" \
+  --library-path "$sysroot/lib/aarch64-linux-gnu:$sysroot/usr/lib/aarch64-linux-gnu:$sysroot/lib:$sysroot/usr/lib" \
+  "$target_helper" "$@"

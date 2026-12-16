@@ -1,0 +1,26 @@
+checkout path	audited commit	project	scope and declared terms	evidence path within project
+third_party/surge-xt	08b58a7602c77fc814f5d4a28307b783d1406fcc	surge-xt	GPL-3.0-or-later, Claes Johanson and Surge Synth Team. Bundled components, patches and content have further notices.	LICENSE
+third_party/surge-xt/libs/JUCE	cf5754b19c87ea63758802e3f4239c05a77f1412	JUCE	JUCE 7 commercial terms or GPLv3, Raw Material Software Ltd. Four modules also ISC.	LICENSE.md
+third_party/surge-xt/libs/LuaJitLib/LuaJIT	ec6edc5c39c25e4eb3fca51b753f9995e97215da	LuaJIT	MIT, Mike Pall. Includes Lua by the Lua authors and public-domain components. See COPYRIGHT.	COPYRIGHT
+third_party/surge-xt/libs/PEGTL	64af78c6a7959cd5753ad165ec9f65591aa96f2d	PEGTL	MIT, Colin Hirsch and Daniel Frey.	LICENSE
+third_party/surge-xt/libs/clap-juce-extensions	087dd16e2d17e6b3f1c9a92817a8a7348ea08168	clap-juce-extensions	MIT, Paul Walker and contributors. Also requires the selected JUCE terms.	LICENSE.md
+third_party/surge-xt/libs/clap-juce-extensions/clap-libs/clap	df8f16c69ba1c1a15fb105f0c5a2e5b9ac6be742	clap	MIT, Alexandre Bique and CLAP contributors.	LICENSE
+third_party/surge-xt/libs/clap-juce-extensions/clap-libs/clap-helpers	7b53a685e11465154b4ccba3065224dbcbf8a893	clap-helpers	MIT, Alexandre Bique and CLAP contributors.	LICENSE
+third_party/surge-xt/libs/eurorack/eurorack	f7614460cd3e295f6f6132f9052984c7bca9a69d	eurorack	Emilie Gillet. MIT for STM32F code, GPLv3 for AVR code, CC-BY-SA-3.0 for hardware. Subdirectory exceptions.	README.md
+third_party/surge-xt/libs/fmt	a33701196adfad74917046096bf5a2aa0ab0bb50	fmt	MIT with optional compiled-object exception, Victor Zverovich. Python notice and Bootstrap assets in docs.	LICENSE.rst
+third_party/surge-xt/libs/libsamplerate	d0ea53db94a329bce56e9382852e0931d7744651	libsamplerate	BSD-2-Clause, Erik de Castro Lopo and contributors. Separate m4 notices.	COPYING
+third_party/surge-xt/libs/melatonin_inspector	b7a0f2de07ed8692963605561fe1a3793885994b	melatonin_inspector	MIT, Sudara Williams. JUCE dependency.	LICENSE
+third_party/surge-xt/libs/oddsound-mts/MTS-ESP	3eb56f2452244b343ce738efd067d1082b67f9b4	MTS-ESP	0BSD, ODDSound Ltd. README addresses bundling libMTS binaries/installers.	LICENSE
+third_party/surge-xt/libs/pffft	96292e6965f74d5e08108f5f717df0bf8aa06b57	pffft	FFTPACK/UCAR BSD-style notice, Julien Pommier, Paul Swarztrauber, NCAR/UCAR. See pffft.c.	pffft.c
+third_party/surge-xt/libs/pybind11	0bd8896a4010f2d91b2340570c24fa08606ec406	pybind11	BSD-3-Clause, Wenzel Jakob and contributors. Contribution terms in .github/CONTRIBUTING.md.	LICENSE
+third_party/surge-xt/libs/simde	71fd833d9666141edcd1d3c109a80e228303d8d7	simde	MIT, Evan Nemerson and contributors. Also CC0 declarations and other per-file notices.	COPYING
+third_party/surge-xt/libs/simde/test/munit	da8f73412998e4f1adf1100dc187533a51af77fd	munit	MIT, Evan Nemerson.	COPYING
+third_party/surge-xt/libs/sst/sst-basic-blocks	ae9c7e4f3ab58c9b26c5b45995a8adc16ec0830d	sst-basic-blocks	GPL-3.0-or-later, Surge Synth Team. Explicit individual-header exceptions.	LICENSE.md
+third_party/surge-xt/libs/sst/sst-cpputils	9418be4d6e059e236db43f99925f46492203ec55	sst-cpputils	MIT, authors in Git history.	LICENSE.md
+third_party/surge-xt/libs/sst/sst-effects	43a54d94370986f7fe92931493435f2a8b67603f	sst-effects	GPL-3.0-or-later, Surge Synth Team and individual DSP authors.	LICENSE.md
+third_party/surge-xt/libs/sst/sst-filters	9eb74b595c0fc244fdd67452fc17948edec4cf28	sst-filters	GPLv3 family, Surge Synth Team. See individual headers for version options.	LICENSE.md
+third_party/surge-xt/libs/sst/sst-plugininfra	49ee7eb761bc06d0c0a012659f975d59b868e3e8	sst-plugininfra	MIT for most files, zlib for TinyXML and strnatcmp.	LICENSE.md
+third_party/surge-xt/libs/sst/sst-plugininfra/libs/filesystem/ghc-filesystem	614bbe87b80435d87ab8791564370e0c1d13627d	ghc-filesystem	MIT, Steffen Schümann.	LICENSE
+third_party/surge-xt/libs/sst/sst-plugininfra/libs/miniz	16413c213de38e703d883006193734e8b1178d5d	miniz	MIT, RAD Game Tools, Valve, Rich Geldreich and Tenacious Software.	LICENSE
+third_party/surge-xt/libs/sst/sst-waveshapers	42bfa678e4f2447d0f4c9a51b7ba7ea68f6da108	sst-waveshapers	GPLv3 family, Surge Synth Team. See individual headers for version options.	LICENSE.md
+third_party/surge-xt/libs/tuning-library	4cbe55f2da86c0302368a681406553a1dd7074dd	tuning-library	MIT, Paul Walker and contributors.	LICENSE.md

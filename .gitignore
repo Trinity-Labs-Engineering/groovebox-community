@@ -1,0 +1,9 @@
+/data/chromium/
+/data/logs/
+/data/run/
+/data/state/
+/ui/dist/
+/ui/node_modules/
+/native/groovebox_jack/build-*/
+__pycache__/
+*.pyc

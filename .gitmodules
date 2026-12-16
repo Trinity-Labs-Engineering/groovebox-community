@@ -1,0 +1,9 @@
+[submodule "plugins/recorder8"]
+	path = plugins/recorder8
+	url = https://github.com/Trinity-Labs-Engineering/recorder8-community.git
+[submodule "plugins/sequencer8"]
+	path = plugins/sequencer8
+	url = https://github.com/Trinity-Labs-Engineering/sequencer8-community.git
+[submodule "third_party/surge-xt"]
+	path = third_party/surge-xt
+	url = https://github.com/Trinity-Labs-Engineering/surge.git
